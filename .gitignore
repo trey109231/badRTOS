@@ -1,0 +1,16 @@
+# AVR build outputs
+*.o
+*.elf
+*.hex
+*.lst
+*.map
+
+# monitor logs
+*.csv
+*.log
+
+# editor / OS noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
